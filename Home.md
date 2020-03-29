@@ -179,6 +179,9 @@ Debugging Vim Syntax
 If you are bold enough to try your hand on debugging Vim syntax file,
 see my [DEBUG.md](https://github.com/egberts/vim-syntax-bind-named/blob/master/DEBUG.md) on how to debug a Vim syntax file.
 
+Install
+-------
+See [INSTALL.md](https://github.com/egberts/vim-syntax-bind-named/blob/master/INSTALL.md) on how to install this Vim syntax to your local Vim settings.
 
 To Vim Developers
 -----------------
