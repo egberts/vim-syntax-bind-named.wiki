@@ -196,3 +196,5 @@ As a result of this Vim limitation, I've had to
 duplicate IPv6 match patterns through this syntax file to get around
 this vim 8.1 limitation.  But it works and faster so.
 
+## Color Schemes
+[[Color Schemes]] for Bind9
